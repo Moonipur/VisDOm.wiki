@@ -1,1 +1,1 @@
-# VisualizationOmicsData (VOD)
+# VisDOm
